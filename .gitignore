@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+data/chroma_db/
+data/runtime/
+data/browser_profile/
+data/voice_samples/*
+!data/voice_samples/.gitkeep
+data/user_profile.json
+data/memories.json
